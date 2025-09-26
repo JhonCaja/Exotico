@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider de de Frutas JHONCV</title>
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css'>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main>
+        <!-- Encabezado -->
+        <header>
+            <h2 class="logo">Frutas</h2>
+        </header>
+
+        <!-- Botones -->
+        <div>
+            <button id="prevButton" class="wave"><i class="fa-solid fa-chevron-left"></i></button>
+            <button id="nextButton" class="wave"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <!-- Secciones Fijas -->
+        <div class="text">
+            <h1 class="h1">Pera</h1>
+            <div class="cane-image">
+                <img src="Images/cane.svg" alt="Lata de bebida">
+                <img src="Images/Labels.jpg" alt="Etiquetas" class="cane-labels">
+            </div>
+        </div>
+        <!-- Fin de Secciones Fijas -->
+
+        <!-- Sección de Imágenes de Frutas -->
+        <div class="section-container-main">
+            <div class="section-container">
+                <section class="section" id="section1">
+                    <div class="fruit-images">
+                        <div class="image-one fruit-image"><img src="Images/pear-one.png" alt="Imagen de pera"></div>
+                        <div class="image-two fruit-image"><img src="Images/pear-two.png" alt="Imagen de pera"></div>
+                        <div class="image-three fruit-image"><img src="Images/pear-three.png" alt="Imagen de pera"></div>
+                        <div class="image-four fruit-image"><img src="Images/pear-four.png" alt="Imagen de pera"></div>
+                    </div>
+                </section>
+                <section class="section" id="section2">
+                    <div class="fruit-images">
+                        <div class="image-one fruit-image"><img src="Images/apple-one.png" alt="Imagen de manzana"></div>
+                        <div class="image-two fruit-image"><img src="Images/apple-two.png" alt="Imagen de manzana"></div>
+                        <div class="image-three fruit-image"><img src="Images/apple-three.png" alt="Imagen de manzana"></div>
+                        <div class="image-four fruit-image"><img src="Images/apple-four.png" alt="Imagen de manzana"></div>
+                    </div>
+                </section>
+                <section class="section" id="section3">
+                    <div class="fruit-images">
+                        <div class="image-one fruit-image"><img src="Images/exotic-one.png" alt="Imagen de fruta exótica"></div>
+                        <div class="image-two fruit-image"><img src="Images/exotic-two.png" alt="Imagen de fruta exótica"></div>
+                        <div class="image-three fruit-image"><img src="Images/exotic-three.png" alt="Imagen de fruta exótica"></div>
+                        <div class="image-four fruit-image"><img src="Images/exotic-four.png" alt="Imagen de fruta exótica"></div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js'></script>
+    <script src="./script.js"></script>
+</body>
+</html>
+
